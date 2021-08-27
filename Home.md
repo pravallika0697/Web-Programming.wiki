@@ -9,15 +9,22 @@
 * **GitHub - Create a new repository**
 
 ![](https://github.com/pravallika0697/Web-Programming/blob/main/Documentation/create%20repo.png)
+
 ![](https://github.com/pravallika0697/Web-Programming/blob/main/Documentation/Screenshot%20(10).png)
 
 * **Download GitHub Desktop**
+
+![](https://github.com/pravallika0697/Web-Programming/blob/main/Documentation/install%20gh%20desk.png)
+
 * **Sign into GitHub.com**
+
+![](https://github.com/pravallika0697/Web-Programming/blob/main/Documentation/down%20gh%20desk.png)
+
 * **GitHub –Cloning an existing project (Web-Programming)**
 
 ![](https://github.com/pravallika0697/Web-Programming/blob/main/Documentation/Screenshot%20(11).png)
 
-Project cloned to the local repository
+* **Project cloned to the local repository**
 
 ![](https://github.com/pravallika0697/Web-Programming/blob/main/Documentation/Screenshot%20(13).png)
 
