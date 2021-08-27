@@ -5,7 +5,7 @@
 ![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP1/Documentation/1st%20page.PNG)
 * **Created a GitHub account.**
 
-* **GitHub - Create a new repository**
+* **GitHub - Create a new repository with readme file**
 
 ![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP1/Documentation/create%20repo.png)
 
@@ -15,7 +15,7 @@
 
 ![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP1/Documentation/install%20gh%20desk.png)
 
-* **Sign into GitHub.com**
+* **Sign into GitHub.com successfully**
 
 ![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP1/Documentation/down%20gh%20desk.png)
 
@@ -31,19 +31,19 @@
 
 ![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP1/Documentation/Screenshot%20(17).png)
 
-* **GitHub -Adding file to project**
+* **GitHub - Adding a text file demo to project**
 
-![](https://github.com/pravallika0697/Web-Programming/blob/main/Documentation/Add%20file.PNG)
+![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP1/Documentation/Add%20file.PNG)
 
-* **GitHub -Commit file to project**
+* **GitHub - Commit demo.txt file to project**
 
 ![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP1/Documentation/commit%20file.PNG)
 
-* **GitHub –Push file to cloud**
+* **GitHub – Push demo.txt file to cloud**
 
 ![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP1/Documentation/Pushfile.png)
 
-* **GitHub –Check file on cloud**
+* **GitHub – Check demo.txt file on cloud**
 
 ![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP1/Documentation/Check%20file.PNG)
 
@@ -57,15 +57,15 @@
 
 ![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP1/Documentation/install%20ws.jpeg)
 
-* **WebStorm IDE –Creating New Project**
+* **WebStorm IDE – Creating New Project**
 
 ![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP1/Documentation/create%20project%20ws.jpeg)
 
-* **WebStorm IDE -Creating HTML file**
+* **WebStorm IDE - Creating .HTML file**
 
 ![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP1/Documentation/create%20html%20file.jpeg)
 
-* **WebStorm IDE -Run HTML file**
+* **WebStorm IDE - Run .HTML file**
 
 ![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP1/Documentation/Run%20html%20file.jpeg)
 
