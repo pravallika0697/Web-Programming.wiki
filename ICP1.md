@@ -47,6 +47,18 @@
 
 ![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP1/Documentation/Check%20file.PNG)
 
+* **Successfully used fork for angular page for the link provided**
+
+![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP1/Documentation/Screenshot%20(56).png)
+
+* **Created an issue**
+
+![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP1/Documentation/Screenshot%20(55).png)
+
+* **Created a new branch and modified the file and pulled the branch**
+
+![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP1/Documentation/Screenshot%20(54).png)
+
 * **Created an account in WebStorm IDE using UMKC student email id**
 
 ![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP1/Documentation/download%20webstrom.PNG)
