@@ -1,0 +1,31 @@
+**Web Programming- ICP2**
+* **HTML TASK**
+
+As discussed in the class I've created an .HTML page called index.html, it contains different block-level and in-line elements like paragraphs, headings, ordered list, unordered list, bold (<b>), italic (<i>), div, and span tags.
+I've also inserted a clickable image that redirects you to the location of the image in a new tab, also inserted a video using a video tag that has controls like play, pause, etc.
+
+**Code Snippet**
+![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP2/task%201/documentation/code1.PNG)
+![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP2/task%201/documentation/code2.PNG)
+![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP2/task%201/documentation/code3.PNG)
+
+**Output screenshots.**
+
+![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP2/task%201/documentation/output1.PNG)
+![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP2/task%201/documentation/output2.PNG)
+
+As mentioned the clickable image, a screenshot of the image.
+![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP2/task%201/documentation/clickable%20img%20(1).png)
+
+* **Google home page - Task 2**
+
+Downloaded the Source Code and executed the starter code given in the'Inclass'folder with WebStorm2, also added the notifications icon and profile picture in the corner of the page and the recently opened tabs below the search bars of Google.
+
+**HTML code snippet**
+![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP2/task%202/documentation/code1.PNG)
+![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP2/task%202/documentation/code2.PNG)
+![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP2/task%202/documentation/code3.PNG)
+
+**CSS code snippet**
+
+
