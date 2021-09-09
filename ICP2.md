@@ -14,6 +14,8 @@ I've also inserted a clickable image that redirects you to the location of the i
 ![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP2/task%201/documentation/output1.PNG)
 ![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP2/task%201/documentation/output2.PNG)
 
+Video Link : https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=6b52683f-c20d-4068-a185-ad9a015e71f7
+
 As mentioned the clickable image, a screenshot of the output.
 ![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP2/task%201/documentation/clickable%20img%20(1).png)
 
