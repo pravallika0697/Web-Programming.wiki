@@ -84,6 +84,6 @@ Make the page responsive and check its responsiveness as the screen size increas
 
 ***
 
-**Video Link :
+**Video Link : https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=6e6d04a0-a3a1-4278-b096-ada200453875**
 
 
