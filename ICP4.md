@@ -9,7 +9,8 @@
 When the user mouse hovers on the image, it should change the empty frame's background with relevant images and text. For example, when the mouse hovered on Image I's first image, it should change the empty frame's contents (both background image and text).
 
 **JavaScript code snippet**
-* https://github.com/pravallika0697/Web-Programming/tree/main/Web/ICP4/Hover%20Image
+
+* https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP4/Hover%20Image/hover.js
 
 ![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP4/Hover%20Image/documentation/jscode.PNG)
 
@@ -68,6 +69,10 @@ Displays the following user's account details:
 ![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP4/GitHub%20user%20finder/documentation/Screenshot%20(81).png)
 
 ![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP4/GitHub%20user%20finder/documentation/Screenshot%20(82).png)
+
+
+***
+
 
 
 
