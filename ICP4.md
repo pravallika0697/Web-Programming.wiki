@@ -62,13 +62,17 @@ Displays the following user's account details:
 
 **Output - Task 2**
 
-![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP4/GitHub%20user%20finder/documentation/Screenshot%20(79).png)
+![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP4/GitHub%20user%20finder/documentation/output%20(5).png)
 
-![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP4/GitHub%20user%20finder/documentation/Screenshot%20(80).png)
+![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP4/GitHub%20user%20finder/documentation/output%20(6).png)
 
-![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP4/GitHub%20user%20finder/documentation/Screenshot%20(81).png)
+![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP4/GitHub%20user%20finder/documentation/output%20(7).png)
 
-![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP4/GitHub%20user%20finder/documentation/Screenshot%20(82).png)
+![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP4/GitHub%20user%20finder/documentation/output%20(8).png)
+
+![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP4/GitHub%20user%20finder/documentation/output%20(9).png)
+
+
 
 
 ***
