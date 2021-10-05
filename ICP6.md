@@ -52,38 +52,64 @@ I have created applications on Four Square and EDAMAM API for place and recipe d
 
 **Home Page:**
 
-**OUTPUT For Home Page:**
+![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP6/documentation/Screenshot%20(124).png)
 
-***
+![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP6/documentation/Screenshot%20(125).png)
+
+**OUTPUT For Home Page:**
 
 The user can subscribe to receive notifications on a new recipe added.
 
+![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP6/documentation/Screenshot%20(128).png)
 
+![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP6/documentation/Screenshot%20(126).png)
 
-**Routing Module:**
 
 ***
+
+**Routing Module:**
 
 **Code:**
 
 Using the Routing Module and router link the navigation is done between different pages.
 
+![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP6/documentation/Screenshot%20(129).png)
 
 **Recipe Search page:**
 
 HTML elements are looped over the list of data that is received as a response from the endpoint.
 
+![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP6/documentation/Screenshot%20(130).png)
+
+![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP6/documentation/Screenshot%20(131).png)
+
+![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP6/documentation/Screenshot%20(132).png)
+
+![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP6/documentation/Screenshot%20(133).png)
 
 Using the HttpClient service, I made a call using the client is and the secret to the endpoint, and the response is stored in a variable. This variable is bonded to HTML elements using ngFor, I have generated the list of recipes and places.
 
+![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP6/documentation/Screenshot%20(134).png)
 
 **OUTPUT:**
+![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP6/documentation/Screenshot%20(135).png)
+
+![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP6/documentation/Screenshot%20(136).png)
 
 The user can navigate directly to the maps on click to view the distance.
 
+![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP6/documentation/Screenshot%20(138).png)
+
 The user can navigate by clicking on the link to view the recipe.
 
+![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP6/documentation/Screenshot%20(137).png)
 
 **Contact page:**
 
+![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP6/documentation/Screenshot%20(139).png)
+
 **OUTPUT:**
+
+![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/ICP6/documentation/Screenshot%20(140).png)
+
+**THANK YOU**
