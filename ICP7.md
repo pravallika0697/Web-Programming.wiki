@@ -4,6 +4,9 @@ Group Members Details:
 2. Name: Prakhya Srungarapu
    email: psrv7@umsystem.edu
 
+***
+
+
 **Overview**
 **Introduction to MEAN stack**
 
@@ -24,12 +27,15 @@ Group Members Details:
 **GitHub Repository**
 https://github.com/pravallika0697/Web-Programming/tree/main/Web/Web_ICP7/Source
 
+***
+
 **Output**
-Main page which displays all the books in database.
+
+* Main page which displays all the books in the database.
 
 ![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/Web_ICP7/Documentation/Screenshot%20(169).png)
 
-Add/creating book with description.
+* Add/creating a book with description.
 
 ![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/Web_ICP7/Documentation/Screenshot%20(170).png)
 
@@ -45,28 +51,28 @@ Add/creating book with description.
 
 ![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/Web_ICP7/Documentation/Screenshot%20(172).png)
 
-**Code Snippet for Edit function**
+* Code Snippet for Edit function
 
 ![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/Web_ICP7/Documentation/Screenshot%20(179).png)
 
-**in book.js**
+* in book.js
 
 ![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/Web_ICP7/Documentation/update.PNG)
 
-**Added books are reflected in database**
+* Added books are reflected in database.
 
 ![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/Web_ICP7/Documentation/Screenshot%20(173).png)
 
 ![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/Web_ICP7/Documentation/Screenshot%20(174).png)
 
-**Editing book publishing year for Sri Rama Dasu will update in database**
+* Editing book publishing year for Sri Rama Dasu will update in database
 
 ![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/Web_ICP7/Documentation/Screenshot%20(175).png)
 
 
 ***
 
-**Deleting a book from the list of books and it get's updated in the database**
+* Deleting a book from the list of books and it get's updated in the database.
 
 * Before deleting the book Bahubali.
 
@@ -92,6 +98,10 @@ Add/creating book with description.
 
 ![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/Web_ICP7/Documentation/delete1.PNG)
 
+
+**Thank You,**
+**Pravallika Sai K.**
+**Prakhya S.**
 
 
 
