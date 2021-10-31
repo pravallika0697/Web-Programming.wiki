@@ -24,6 +24,7 @@
 
 
 **Source code**
+
 https://github.com/pravallika0697/Web-Programming/tree/main/Mobile/Mobile_ICP9/Source/PizzaOrderingApp
 
 
@@ -56,6 +57,16 @@ SummaryOrderActivity and calculatePrice are critical routines for processing use
 The sendEmail function is called when you click the submit button on the main activity. Send email generates a string from certain input data, such as name, email, and the summary provided previously, which may be processed into the email's address, subject, and body. This string is used with the implicit objective of exiting the main activity, launching any email client, and sending an email using the shared data for the address, subject, and body.
 
 ![](https://github.com/pravallika0697/Web-Programming/blob/main/Mobile/Mobile_ICP9/Documentation/Screenshot%20(187).png)
+
+### Output
+
+![](https://github.com/pravallika0697/Web-Programming/blob/main/Mobile/Mobile_ICP9/Documentation/Capture.PNG)
+
+![](https://github.com/pravallika0697/Web-Programming/blob/main/Mobile/Mobile_ICP9/Documentation/Capture1.PNG)
+
+![](https://github.com/pravallika0697/Web-Programming/blob/main/Mobile/Mobile_ICP9/Documentation/Capture2.PNG)
+
+![](https://github.com/pravallika0697/Web-Programming/blob/main/Mobile/Mobile_ICP9/Documentation/Capture3.PNG)
 
 
 
