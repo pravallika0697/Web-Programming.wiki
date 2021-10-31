@@ -7,7 +7,7 @@
 **Name: Pravallika Sai Krothapalli**
 
 
-**GitHub Repository:**
+**GitHub Repository: https://github.com/UMKC-APL-WebMobileProgramming/ICP9-pravallika0697**
 
 
 ***
@@ -36,6 +36,10 @@ https://github.com/pravallika0697/Web-Programming/tree/main/Mobile/Mobile_ICP9/S
 * After submitting an order, it will auto-navigate the user to the order summary page.
 * User can send an email with the summary of the order details.
 
+
+***
+
+
 ### MainActivity
 
 The manifest includes both the MainActivity and the primary activities, allowing intentions to travel between them and data to be transmitted. The button summary calls the function submitOrder. Using an explicit purpose in the function, you may shift to the summary activity and transfer data from the input form and the getOrderSummaryMessage method to the summary page.
@@ -60,6 +64,8 @@ The sendEmail function is called when you click the submit button on the main ac
 
 ![](https://github.com/pravallika0697/Web-Programming/blob/main/Mobile/Mobile_ICP9/Documentation/Screenshot%20(188).png)
 
+
+***
 
 ### Output
 
