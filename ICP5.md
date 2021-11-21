@@ -1,57 +1,56 @@
+### ICP - 5 
+### Group - 39 
+## My partner name: Prakhya Srungarapu
+
 **Task - 1: To-Do Application**
 
-Implement a to-do web application using Angular
+**Objective: Develop a basic to-do list application using Angular (not AngularJS)elements,which are discussed and used in Use Case**
 
 **Task - 2: Countdown timer**
 
-Develop a basic countdown timer application using Angular elements discussed and used in Use Case.
+* Implement a count-down timer that displays months, days, hours, minutes, and seconds to a user-entered event.
+* Create separate components, template, and CSS files for Task 2 (keep it clean)
+* Combine both tasks into single applications
 
 **Task - 1:**
 Write functions to add, delete and complete tasks in the to-do application
 
-![](https://github.com/pravallika0697/Web-Programming/blob/main/Screenshot%20(117).png)
+![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/Web_ICP5/documentation/Screenshot%20(255).png)
 
 **Output**
 
 Application look and feel: 
 
-![](https://github.com/pravallika0697/Web-Programming/blob/main/Screenshot%20(116).png)
+![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/Web_ICP5/documentation/Screenshot%20(256).png)
 
-* Completing a task (Represented by strike through text):
+* Adding/ Submitting new item to To-Do List
 
-![](https://github.com/pravallika0697/Web-Programming/blob/main/Screenshot%20(119).png)
+![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/Web_ICP5/documentation/Capture.PNG)
 
-* Deleting a task (Tasks completely removed):
+![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/Web_ICP5/documentation/Capture1.PNG)
 
-![](https://github.com/pravallika0697/Web-Programming/blob/main/Screenshot%20(118).png)
+* Checking items for completion (Text and icon turns green)
 
-Deleted task 2
+![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/Web_ICP5/documentation/Capture2.PNG)
 
-![](https://github.com/pravallika0697/Web-Programming/blob/main/Screenshot%20(119).png)
+* Deleted Task 1
 
-* Adding new task called hello(Tasks get appended at the end of the list)
+![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/Web_ICP5/documentation/Capture3.PNG)
 
-![](https://github.com/pravallika0697/Web-Programming/blob/main/Screenshot%20(120).png)
 
-**Task -2:**
+### Task - 2
+### Countdown Timer with User's event input
 
-* Countdown timer starts running by default
+![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/Web_ICP5/documentation/Capture4.PNG)
 
-![](https://github.com/pravallika0697/Web-Programming/blob/main/timer.PNG)
+### Date picker for user's event
+* User can select date and time
+* Count down timer will display time according to date/time entered
 
-* Date calculation
+![](https://github.com/pravallika0697/Web-Programming/blob/main/Web/Web_ICP5/documentation/Screenshot%20(259).png)
 
-![](https://github.com/pravallika0697/Web-Programming/blob/main/Screenshot%20(123).png)
-
-* We can also custom select date using date picker.
-
-![](https://github.com/pravallika0697/Web-Programming/blob/main/Screenshot%20(121).png)
-
-* Timer gets started till upto the date and time picked.
-
-![](https://github.com/pravallika0697/Web-Programming/blob/main/Screenshot%20(122).png)
 
 ICP Video: https://loom.com/share/folder/e66e3b796f4048acacbed9863d12afdb
 
-GitHub (Sourcecode): https://github.com/UMKC-APL-WebMobileProgramming/ICP5-pravallika0697/tree/main/Source
+GitHub (Sourcecode):https://github.com/pravallika0697/Web-Programming/tree/main/Web/Web_ICP5/source/ToDoICP/src
 
