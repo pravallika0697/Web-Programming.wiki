@@ -46,6 +46,14 @@
 
 ### Firebase
 
+*  Sign up to Firebase account using Gmail and create a project for using the database.
+
+![](https://github.com/pravallika0697/Web-Programming/blob/main/Mobile/Mobile_ICP12/doc/Screenshot%20(263).png)
+* Sign up using the details
+* Sign in using the registered details
+* Update the details
+* The details will be saved to the firebase database
+
 * Home page
 
 ![](https://github.com/pravallika0697/Web-Programming/blob/main/Mobile/Mobile_ICP12/doc/Screenshot_1638161596.png)
