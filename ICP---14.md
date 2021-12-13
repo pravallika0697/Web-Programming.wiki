@@ -52,9 +52,14 @@
 
 ### Steps to generate Signed APK.
 
+* Select generate single bundle/APK option 
+
 ![](https://github.com/pravallika0697/Web-Programming/blob/main/Mobile/Mobile_ICP14/Documentation/Screenshot%20(288).png)
 
+* Create a new key store path to store the file
+
 ![](https://github.com/pravallika0697/Web-Programming/blob/main/Mobile/Mobile_ICP14/Documentation/Screenshot%20(284).png)
+
 
 ![](https://github.com/pravallika0697/Web-Programming/blob/main/Mobile/Mobile_ICP14/Documentation/Screenshot%20(285).png)
 
